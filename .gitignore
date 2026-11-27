@@ -1,0 +1,8 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+outputs/models/*.pth
+outputs/final_submission/*.pth
